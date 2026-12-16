@@ -142,5 +142,6 @@ description: # all combinations are possible: (title+text+image, title+image, te
           <li><a href=\"https://wcsng.ucsd.edu/sensync/\"><b>SenSync</b></a> — Real-time and accurate passive sensing. IEEE RFID 2025. &nbsp;<span style=\"background:#fffdf0; border:1px solid #c9a227; border-radius:4px; padding:2px 7px; font-size:12px;\">&#127942; Best Paper Award</span></li>
           <li><a href=\"https://wcsng.ucsd.edu/sigar_demo/\"><b>SIGAR</b></a> — Sensor integration gateway using augmented reality. ACM/IEEE SenSys 2025. &nbsp;<span style=\"background:#f0f0f0; border:1px solid #aaa; border-radius:4px; padding:2px 7px; font-size:12px;\">&#129352; Best Demo Runner-up</span></li>
           <li><a href=\"https://wcsng.ucsd.edu/tunetag/\"><b>TuneTag</b></a> — Long-range reliable battery-free sensing. IEEE Journal of RFID 2025.</li>
+          <li><a href=\"https://wcsng.ucsd.edu/lockstep/\"><b>Lockstep</b></a> — Reliable battery-free sensing under motion and aerial drone interrogation. IEEE INFOCOM 2027.</li>
         </ul>"
 ---
